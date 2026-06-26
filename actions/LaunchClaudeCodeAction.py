@@ -1,3 +1,4 @@
+import shlex
 import shutil
 import subprocess
 
@@ -32,7 +33,7 @@ class LaunchClaudeCodeAction(ActionCore):
         terminal = _find_terminal()
         if terminal is None:
             return
-        cmd = f"cd {work_dir} && claude"
+        cmd = f"cd {shlex.quote(work_dir)} && claude"
         if terminal == "alacritty":
             subprocess.Popen(["alacritty", "-e", "bash", "-c", cmd])
         elif terminal == "kitty":

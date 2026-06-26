@@ -1,3 +1,4 @@
+import shlex
 import shutil
 import subprocess
 
@@ -38,7 +39,7 @@ class TriggerAgentAction(ActionCore):
         terminal = _find_terminal()
         if terminal is None:
             return
-        full_cmd = f"cd {work_dir} && claude '{command}'"
+        full_cmd = f"cd {shlex.quote(work_dir)} && claude {shlex.quote(command)}"
         if terminal == "alacritty":
             subprocess.Popen(["alacritty", "-e", "bash", "-c", full_cmd])
         elif terminal == "kitty":

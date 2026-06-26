@@ -15,7 +15,7 @@ from .actions.LaunchClaudeCodeAction import LaunchClaudeCodeAction
 from .actions.TriggerAgentAction import TriggerAgentAction
 from .actions.ScreenSummaryAction import ScreenSummaryAction
 
-POLL_INTERVAL = 300  # seconds - Anthropic status changes infrequently
+POLL_INTERVAL = 60
 
 
 class ClaudePlugin(PluginBase):

@@ -1,0 +1,15 @@
+{
+    "id": "com_laeborg_ClaudePlugin",
+    "name": "Claude Plugin (Laeborg)",
+    "version": "0.1.0",
+    "minimum-app-version": "1.5.0-beta.14",
+    "app-version": "1.5.0-beta.14",
+    "github": "https://github.com/laeborg/StreamController-ClaudePlugin",
+    "descriptions": {
+        "en_US": "Anthropic Claude API usage, token cost, API status, and Claude Code launcher."
+    },
+    "short-descriptions": {
+        "en_US": "Claude API usage, cost, status, launcher."
+    },
+    "tags": ["Claude", "Anthropic", "AI", "Productivity"]
+}

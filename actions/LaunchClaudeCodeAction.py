@@ -41,7 +41,7 @@ class LaunchClaudeCodeAction(ActionCore):
         elif terminal == "gnome-terminal":
             subprocess.Popen(["gnome-terminal", "--", "bash", "-c", cmd])
         else:
-            subprocess.Popen([terminal, "-e", f"bash -c '{cmd}'"])
+            subprocess.Popen([terminal, "-e", "bash", "-c", cmd])
 
     def get_supported_inputs(self):
         from src.backend.PluginManager.ActionInputSupport import ActionInputSupport

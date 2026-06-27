@@ -53,9 +53,6 @@ def render_claude_summary(usage_today: dict, api_status: dict) -> Image.Image:
             break
         font_size -= 1
 
-    if font is None:
-        font = _load_font(16)
-
     bbox = draw.textbbox((0, 0), text, font=font)
     x = (SCREEN_W - (bbox[2] - bbox[0])) // 2
     y = (SCREEN_H - (bbox[3] - bbox[1])) // 2 - bbox[1]

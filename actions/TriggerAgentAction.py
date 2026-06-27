@@ -47,7 +47,7 @@ class TriggerAgentAction(ActionCore):
         elif terminal == "gnome-terminal":
             subprocess.Popen(["gnome-terminal", "--", "bash", "-c", full_cmd])
         else:
-            subprocess.Popen([terminal, "-e", f"bash -c '{full_cmd}'"])
+            subprocess.Popen([terminal, "-e", "bash", "-c", full_cmd])
 
     def get_config_rows(self):
         settings = self.get_settings()

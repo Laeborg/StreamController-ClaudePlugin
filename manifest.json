@@ -11,5 +11,6 @@
     "short-descriptions": {
         "en_US": "Claude API usage, cost, status, launcher."
     },
-    "tags": ["Claude", "Anthropic", "AI", "Productivity"]
+    "tags": ["Claude", "Anthropic", "AI", "Productivity"],
+    "thumbnail": "assets/thumbnail.png"
 }
